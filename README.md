@@ -1,5 +1,14 @@
 # hive-bambu
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-bambu.svg)](https://clojars.org/io.github.hive-agi/hive-bambu)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-bambu)](https://cljdoc.org/d/io.github.hive-agi/hive-bambu/CURRENT)
+[![release](https://github.com/hive-agi/hive-bambu/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-bambu/actions/workflows/release.yml)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+
+<!-- /hive-badges -->
+
 An agent can slice a model with BambuStudio through hive, compare settings, export a print-order bundle and inspect printer commands without bypassing the print gate.
 
 ![First layer of the hive geometry slab, drawn from the actual BambuStudio G-code](docs/showcase/plate-first-layer.png)
